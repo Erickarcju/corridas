@@ -1,5 +1,9 @@
-relationship 8ee16ba7-8303-4aad-8916-d52545f83dcf
+relationship bfb6258c-87e9-4682-b74d-ca2b5bbb4965
 	joinOnDateBehavior: datePartOnly
+	fromColumn: DCalendario.Date
+	toColumn: LocalDateTable_9273edfe-d759-4357-ac54-43848e140935.Date
+
+relationship 677ac42e-7857-13a7-ec07-3aa98569d77f
 	fromColumn: Dados.Data
-	toColumn: LocalDateTable_63e46355-d5b4-4b4a-91a4-979d7b82aed8.Date
+	toColumn: DCalendario.Date
 

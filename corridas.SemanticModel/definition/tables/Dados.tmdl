@@ -38,11 +38,6 @@ table Dados
 		summarizeBy: none
 		sourceColumn: Data
 
-		variation Variation
-			isDefault
-			relationship: 8ee16ba7-8303-4aad-8916-d52545f83dcf
-			defaultHierarchy: LocalDateTable_63e46355-d5b4-4b4a-91a4-979d7b82aed8.'Hierarquia de datas'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date

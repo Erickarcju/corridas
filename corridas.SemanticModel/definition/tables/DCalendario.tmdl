@@ -1,0 +1,51 @@
+table DCalendario
+	lineageTag: d14b1076-9430-418a-90f6-4654dd1a26e3
+
+	column Date
+		formatString: General Date
+		lineageTag: 7f394c6e-5037-48a1-a8ad-933da5d90e4b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variation
+			isDefault
+			relationship: bfb6258c-87e9-4682-b74d-ca2b5bbb4965
+			defaultHierarchy: LocalDateTable_9273edfe-d759-4357-ac54-43848e140935.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes = MONTH(DCalendario[Date])
+		formatString: 0
+		lineageTag: 36f1abca-be29-4292-8346-0b599a889e64
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column dia = DAY(DCalendario[Date])
+		formatString: 0
+		lineageTag: e89e3e6f-9929-4dd5-aa07-10ad979e5055
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column ano = YEAR(DCalendario[Date])
+		formatString: 0
+		lineageTag: e95c45e4-a62a-4417-851f-4498c80a0022
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DCalendario = calculated
+		mode: import
+		source = ```
+				
+				CALENDAR (
+				    DATE ( 2025, 10, 1 ),
+				    TODAY ()
+				)
+				
+				```
+
+	annotation PBI_Id = d76bbc19bf194e04ac510a8749bc676c
+

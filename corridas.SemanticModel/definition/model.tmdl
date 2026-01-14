@@ -14,8 +14,9 @@ annotation PBI_ProTooling = ["DevMode"]
 
 ref table Dados
 ref table DateTableTemplate_39575834-db30-4b42-9de0-82e5ce0d36a3
-ref table LocalDateTable_63e46355-d5b4-4b4a-91a4-979d7b82aed8
 ref table Medidas
+ref table DCalendario
+ref table LocalDateTable_9273edfe-d759-4357-ac54-43848e140935
 
 ref cultureInfo pt-BR
 
