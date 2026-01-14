@@ -1,0 +1,277 @@
+table Dados
+	lineageTag: e68b6bbe-3bd2-4021-a57b-6f279ab84a44
+
+	column KM
+		dataType: double
+		lineageTag: 4e5173b4-2ed8-4793-9eee-fb72f4b821ee
+		summarizeBy: sum
+		sourceColumn: KM
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Valor
+		dataType: double
+		lineageTag: 6b16d7b3-10e2-490e-ab6b-77dd46ce2b9f
+		summarizeBy: sum
+		sourceColumn: Valor
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Ganho por KM'
+		dataType: double
+		lineageTag: 1315abf6-bc26-496d-bf96-4d6e87b6394b
+		summarizeBy: sum
+		sourceColumn: Ganho por KM
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Data
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 704214f5-1ba3-47f4-9207-c5f8d7fcc7af
+		summarizeBy: none
+		sourceColumn: Data
+
+		variation Variation
+			isDefault
+			relationship: 8ee16ba7-8303-4aad-8916-d52545f83dcf
+			defaultHierarchy: LocalDateTable_63e46355-d5b4-4b4a-91a4-979d7b82aed8.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Horario Inicio'
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: b2904df0-9c89-410d-a514-411bce5a44a6
+		summarizeBy: none
+		sourceColumn: Horario Inicio
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'Horario Fim'
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: a0e94fb2-e880-481a-894e-77e1ef1d0c17
+		summarizeBy: none
+		sourceColumn: Horario Fim
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column Duração
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 73c60ed9-cdc2-40d4-b5c9-766d3d81f9f6
+		summarizeBy: none
+		sourceColumn: Duração
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column Corrida
+		dataType: int64
+		formatString: 0
+		lineageTag: b7ad500e-b793-4c8f-9e56-f50827762d2b
+		summarizeBy: sum
+		sourceColumn: Corrida
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tipo '
+		dataType: string
+		lineageTag: c02aed49-4204-412c-9b59-87a450eb203d
+		summarizeBy: none
+		sourceColumn: "Tipo "
+
+		annotation SummarizationSetBy = Automatic
+
+	column Obs
+		dataType: string
+		lineageTag: c2c1b437-1569-472a-abfc-76e8d4dcf94e
+		summarizeBy: none
+		sourceColumn: Obs
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ociosidade
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 75869f47-ccd4-4ea8-9d4d-ccba90a413c6
+		summarizeBy: none
+		sourceColumn: Ociosidade
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column Semana
+		dataType: int64
+		formatString: 0
+		lineageTag: cd9546c7-3b32-408f-b2b8-2f4783a159a0
+		summarizeBy: sum
+		sourceColumn: Semana
+
+		annotation SummarizationSetBy = Automatic
+
+	column Dia
+		dataType: int64
+		formatString: 0
+		lineageTag: d5f38941-2a5e-48e3-ab9b-a5d2371ae615
+		summarizeBy: sum
+		sourceColumn: Dia
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mês
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b63568c-88de-46ef-954f-c232263bc780
+		summarizeBy: sum
+		sourceColumn: Mês
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bom ?'
+		dataType: string
+		lineageTag: 1cde60a4-9774-41f3-8535-67ae8152203e
+		summarizeBy: none
+		sourceColumn: Bom ?
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dia da semana'
+		dataType: string
+		lineageTag: f77cc613-07c9-4d74-b781-bef0f180b1a1
+		summarizeBy: none
+		sourceColumn: Dia da semana
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: 555b4afb-018a-419f-b281-8628b5259b61
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'min dura'
+		dataType: int64
+		formatString: 0
+		lineageTag: cc07199b-47e3-49ab-8ff9-025a6d7ae5bd
+		summarizeBy: sum
+		sourceColumn: min dura
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'seg dura'
+		dataType: int64
+		formatString: 0
+		lineageTag: 575515ad-29f2-4a05-af9b-b3b4ed9ca28b
+		summarizeBy: sum
+		sourceColumn: seg dura
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'hora ini'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c4bc591-7131-4a81-b67a-64dbd419e77e
+		summarizeBy: sum
+		sourceColumn: hora ini
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'minuto ini'
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c635ce1-d141-47ab-9110-6de3f0caf377
+		summarizeBy: sum
+		sourceColumn: minuto ini
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'seg ini'
+		dataType: int64
+		formatString: 0
+		lineageTag: ef9341b8-7229-4b8b-8bb1-b9089390a43f
+		summarizeBy: sum
+		sourceColumn: seg ini
+
+		annotation SummarizationSetBy = Automatic
+
+	column _1
+		dataType: string
+		lineageTag: ae8293f4-4f25-4493-a764-c2b2716743a3
+		summarizeBy: none
+		sourceColumn: _1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Indice
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: f794a05a-8609-4540-bacb-82ab82f61969
+		summarizeBy: none
+		sourceColumn: Indice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'P. Duração'
+		dataType: int64
+		formatString: 0
+		lineageTag: 71acebdb-4bea-4f4a-8cca-8af607a1a4b0
+		summarizeBy: sum
+		sourceColumn: P. Duração
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'P. KM'
+		dataType: int64
+		formatString: 0
+		lineageTag: c46d8b95-492d-4111-ba8c-0289a8c06d76
+		summarizeBy: sum
+		sourceColumn: P. KM
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'P.Gan'
+		dataType: int64
+		formatString: 0
+		lineageTag: 35a358e5-e733-4fcf-90f6-0f1bb676b18b
+		summarizeBy: sum
+		sourceColumn: P.Gan
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dados = m
+		mode: import
+		source =
+				let
+				    Fonte = GoogleSheets.Contents("https://docs.google.com/spreadsheets/d/1vtVxc4q6va_JX1bEBrM4cSr0noq35UwLFmfO2pAMopU/edit?gid=1924367825#gid=1924367825"),
+				    Dados_Table = Fonte{[name="Dados",ItemKind="Table"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Dados_Table, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"KM", type number}, {"Valor", type number}, {"Ganho por KM", type number}, {"Data", type date}, {"Horario Inicio", type time}, {"Horario Fim", type time}, {"Duração", type time}, {"Corrida", Int64.Type}, {"Tipo ", type text}, {"Obs", type text}, {"Ociosidade", type time}, {"Semana", Int64.Type}, {"Dia", Int64.Type}, {"Mês", Int64.Type}, {"Bom ?", type text}, {"Dia da semana", type text}, {"status", type text}, {"", type any}, {"min dura", Int64.Type}, {"seg dura", Int64.Type}, {"hora ini", Int64.Type}, {"minuto ini", Int64.Type}, {"seg ini", Int64.Type}, {"_1", type any}, {"Indice", type time}, {"P. Duração", Int64.Type}, {"P. KM", Int64.Type}, {"P.Gan", Int64.Type}}),
+				    #"Linhas Inferiores Removidas" = Table.RemoveLastN(#"Tipo Alterado",1),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Linhas Inferiores Removidas",{"Column1"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Exception
+
+	annotation PBI_NavigationStepName = Navegação
+

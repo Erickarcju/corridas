@@ -1,0 +1,5 @@
+relationship 8ee16ba7-8303-4aad-8916-d52545f83dcf
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dados.Data
+	toColumn: LocalDateTable_63e46355-d5b4-4b4a-91a4-979d7b82aed8.Date
+

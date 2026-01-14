@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "corridas"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f6f0b75c-94eb-44ed-953e-a33448c8fda2"
+  }
+}

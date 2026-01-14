@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "corridas"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0443c16a-9cb1-4dc4-8ea2-dedceb39e177"
+  }
+}
